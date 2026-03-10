@@ -1,0 +1,82 @@
+#pro{
+    font-style: italic;
+    font-size: 2rem;
+    color: red;
+    -webkit-text-stroke: 2px rgba(29, 28, 28, 0.856);
+    font-weight: bolder;
+   
+}
+#NAV{ 
+    padding-top:1rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    position: sticky;
+}
+#welcome{ 
+    display: flex; justify-content: center; 
+    font-size: 8rem;
+    color: blue;
+    font-style: italic;
+    font-weight: bolder;
+    -webkit-text-stroke: 10px rgba(29, 28, 28, 0.856);
+    padding-top: 10rem;
+    padding-left: 5rem;
+    padding-right: 5rem;
+}
+#home{
+background-image: url(https://www.wonderfulpcb.com/wp-content/uploads/2025/03/Role-of-Electronic-Devices-Circuits-in-Modern-Technology.png);
+background-repeat: no-repeat;
+background-size: cover;
+height: auto;
+width: 100%;
+position: relative;
+padding-bottom: 2rem;}
+#t1{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 5rem;
+    border-spacing: 2px;
+}
+th{
+background-color: #048daf;
+height: 40px;
+text-align: center;
+}
+td{
+    text-align: center;
+}
+#hh{
+    background-color: rgb(153, 147, 147);
+    padding-bottom: 1rem;
+    
+}
+#hi{
+    background-image: url(https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000000/content/dam/fom-website/manual/Misc/2018/Singapore2018/Singapore%20start.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+    width: 100%;
+    position: relative;
+}
+#h{
+    display: flex; justify-content: center; 
+    font-size: 8rem;
+    color: blue;
+    font-style: italic;
+    font-weight: bolder;
+    -webkit-text-stroke: 10px rgba(29, 28, 28, 0.856);
+    padding-top: 10rem;
+    padding-left: 5rem;
+    padding-right: 5rem;
+} 
+.ham{
+   display: flex; justify-content: center; 
+    font-size: 2rem;
+    font-style: italic;
+    font-weight: bolder;
+    color: rgb(203, 206, 202);
+    padding-top: 10rem;
+    padding-left: 5rem;
+    padding-right: 5rem; 
+}
